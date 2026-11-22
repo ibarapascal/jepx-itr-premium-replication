@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this data snapshot or code, please cite it as below."
+title: "Replication package: Auction discounts without financial arbitrage — the pricing of Japan's indirect transmission rights"
+type: software
+authors:
+  - family-names: "Jing"
+    given-names: "Jiawei"
+    orcid: "https://orcid.org/0009-0000-8365-367X"
+    affiliation: "Makuhari Development Corporation"
+repository-code: "https://github.com/ibarapascal/jepx-itr-premium-replication"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21435314
+    description: "Concept DOI (all versions); resolves to the latest version"
+# Code: MIT (LICENSE). Files in data/ are public JEPX market data redistributed with attribution; the exchange's terms apply.
+license: MIT
+keywords:
+  - financial transmission rights
+  - indirect transmission rights
+  - forward premium
+  - electricity auctions
+  - JEPX
+  - Japan
+  - reproducibility
+abstract: >-
+  Scripts and a data snapshot that reproduce the analysis of Japan's indirect transmission
+  rights. The snapshot (retrieved 22 November 2026) holds the Japan Electric Power Exchange
+  (JEPX) auction results for weekly and annual products from FY2019 and the half-hourly
+  day-ahead zonal prices. The scripts build a product-level panel of auction terms and realized
+  spreads, and compute every table, figure, and number in the accompanying working paper.
